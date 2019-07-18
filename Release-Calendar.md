@@ -2,7 +2,7 @@ See [What's New](https://github.com/dppalomar/riskParityPortfolio/blob/master/NE
 
 Event | Date 
 ----- | ---- 
-v2.0 Release | September, 2019 
-v1.2 Release | April 19th, 2019 
-v1.1 Release | January 7th, 2019 
-v1.0 Release | December 24th, 2018
+v0.2.0 Release | September, 2019 
+v0.1.2 Release | April 19th, 2019 
+v0.1.1 Release | January 7th, 2019 
+v0.1.0 Release | December 24th, 2018
